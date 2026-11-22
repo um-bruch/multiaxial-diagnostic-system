@@ -1,5 +1,7 @@
 # Multiaxial Diagnostic Expert System (V10)
 
+> **NACHTRAGS-HINWEIS (Stand 2026-09-27):** Dieses Dokument enthält 10 Inventur-Nachträge. Alle finden: Suche nach `NACHTRAG [`. Schwerste Stufe: WIDERLEGT (Abschnitte „Features“ und „Included Instruments“). Astra-Fachprüfung erfolgt; Abschlussbelege im globalen Fallbericht; CLOSED/pausiert bleibt bestehen.
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18736725.svg)](https://doi.org/10.5281/zenodo.18736725)
 
 A research-use-only 6-axis software prototype for structured documentation and coding of psychiatric diagnostic reasoning. It integrates DSM-5-TR, ICD-11, and ICF within one expert-system-style interface, plus a standalone bilingual screening-instrument Testcenter.
@@ -66,14 +68,36 @@ This system addresses the structural gap left by the abolition of the multiaxial
 ### Key Innovations
 
 - **Formal Coverage Analysis** (Ii/IIIi): Set-based metric C(S) = |explained| / |total symptoms| plus percentage-based symptom-diagnosis matrix identifying unexplained symptoms
+
+> **NACHTRAG [P 2026-09-27] — PRÄZISIERT**
+> Die Kennzahl ist ein unkalibrierter, hypothesengenerierender Audit-Index; weder Diagnosevollständigkeit noch Genauigkeit oder Patientennutzen sind damit belegt. Fehlende Angaben, Dubletten, Provenienz und Leakage brauchen getrennte Kontrollen; die Mengenquote ist nicht ohne Weiteres identisch mit der im v5-Paper definierten heuristischen Gewichtsmittelung.
+> **Beleg:** `BEWEISNOTIZ.md` §„Inventur WS-N042“; `.RESEARCH/_inventur/global/berichte/INVENTUR-WS-N042.md` P2.
 - **Symmetric Axis I/III Architecture**: Identical structural tools for psychologists and physicians
 - **PRO/CONTRA Evidence Evaluation**: Structured evidence for/against each diagnosis with confidence estimation
 - **CAVE pattern-based notifications**: Cross-axis rule-based notifications (drug-interaction patterns, lab artifacts, contraindication patterns) — *no automated clinical risk assessment*
 - **Prioritized Investigation Plan**: 3-tier system (Urgent / Important / Monitoring)
+
+> **NACHTRAG [P 2026-09-27] — IRREFÜHREND**
+>
+> Die gemeinsame Vier-Wochen-Kategorie im aktuellen v5-Paper darf nicht auf akute Suizidgefahr oder medizinische Notfälle übertragen werden. Bei akuter Gefährdung ist unverzügliche fachliche Einschätzung und gegebenenfalls Notfallversorgung nötig; reguläre Abklärungsfristen setzen voraus, dass keine akute Gefährdung besteht. Eine Suizidalitätsabklärung allein bezeichnet noch nicht in jedem Fall einen akuten Notfall. Der Forschungsprototyp besitzt damit keine validierte Triage oder klinische Freigabe.
+>
+> **Beleg:** .RESEARCH/_inventur/global/berichte/INVENTUR-WS-N042-ASTRA.md#F15; v5EN324/v5GER332, translations.json:507/1197; NICE NG222, §1.2.8–1.2.9.
 - **Longitudinal Symptom Timeline**: Tracking onset, status, and therapy response over time
 - **HiTOP Spectra**: Automatically computed from Cross-Cutting screening results
+
+> **NACHTRAG [P 2026-09-27] — PRÄZISIERT**
+> Automatische Berechnung bezeichnet hier einen heuristischen Profil-/Visualisierungspfad, kein validiertes HiTOP-Messinstrument. Die Wiederverwendung von Cross-Cutting-Domänen und max()-Proxys belegt weder Konstruktvalidität noch eine klinisch kalibrierte Zuordnung.
+> **Beleg:** `BEWEISNOTIZ.md` §„Inventur WS-N042“; `.RESEARCH/_inventur/global/berichte/INVENTUR-WS-N042-TERRA.md` D005/6.
 - **6-Step Gatekeeper Logic**: Implementing First's (2024) gold-standard differential diagnosis sequence
+
+> **NACHTRAG [P 2026-09-27] — PRÄZISIERT**
+> Der vorhandene historische Review stützt höchstens eine Ausrichtung an der Makrosequenz, nicht eine vollständige Übernahme oder Validierung des lokalen Prototyps. Der nötige Buchkontext von First2024 wurde in dieser Inventur nicht geprüft; der Goldstandard-Anspruch bleibt deshalb unverifiziert und darf keine klinische Gültigkeit weitergeben.
+> **Beleg:** `.RESEARCH/_inventur/global/berichte/INVENTUR-WS-N042-LUNA.md` MC10/D004; `_results/REVIEW_CHAIN_Step7_abschluss.md` Makrosequenz-Qualifizierung.
 - **11 Disorder Modules**: Complete screening-to-diagnosis coverage via hierarchical state machine
+
+> **NACHTRAG [P 2026-09-27] — PRÄZISIERT**
+> Die Modul-/Workflowstruktur ist kein Nachweis vollständiger diagnostischer Abdeckung, korrekter individueller Diagnosen oder klinischer Validierung. Die vorhandenen System- und Pilotgates bleiben offen; „complete“ darf nicht als abgeschlossene klinische Leistung übernommen werden.
+> **Beleg:** `BEWEISNOTIZ.md` §„Inventur WS-N042“/„Aktuelle Manuskript-Nachzüge“; `PROJEKTPLAN.md` Claim-Ceiling.
 
 ## Scientific Paper
 
@@ -85,6 +109,10 @@ The preprint is available in English, German, and a combined bilingual edition:
 - [`paper/Review_Multiaxiale_Diagnostik_v4_en.pdf`](paper/Review_Multiaxiale_Diagnostik_v4_en.pdf) -- English
 - [`paper/Review_Multiaxiale_Diagnostik_v4_ger.pdf`](paper/Review_Multiaxiale_Diagnostik_v4_ger.pdf) -- German
 - [`paper/Review_Multiaxiale_Diagnostik_v4_kombi.pdf`](paper/Review_Multiaxiale_Diagnostik_v4_kombi.pdf) -- combined bilingual edition
+
+> **NACHTRAG [P 2026-09-27] — ÜBERHOLT**
+> Die v4-Rootverweise oben sind veraltet; der lokale Bestand führt aktuell `paper/Review_Multiaxiale_Diagnostik_v5_en.pdf`, `paper/Review_Multiaxiale_Diagnostik_v5_ger.pdf` und `paper/Review_Multiaxiale_Diagnostik_v5_kombi.pdf`. Lokaler v5-Bestand ist nicht automatisch identisch mit dem öffentlichen Release; die Inventur ändert oder veröffentlicht keine PDFs.
+> **Beleg:** `.RESEARCH/_inventur/global/berichte/INVENTUR-WS-N042-MANIFEST.json` L0; `TODO.md` Zenodo Upload Check2026-08-01 und offener Paritäts-/Release-HOLD.
 
 ### Data-Integrity & Input-Validation Layer (V10)
 
@@ -101,7 +129,18 @@ A standalone web application for digital administration of all 16 validated scre
 ### Features
 
 - **26 validated instruments** -- the original adult/core set plus 10 expansion instruments for child/adolescent, bipolar, drug-use, and extended cross-cutting screening; all publicly documented in the repo and available bilingually (DE/EN), with translation-status notes where official German wording is not available
+
+> **NACHTRAG [P 2026-09-27] — PRÄZISIERT**
+> Die Zahl26 beschreibt vorhandene JSON-Definitionen, nicht26 validierte lokale digitale Implementierungen oder validierte deutsche Arbeitsübersetzungen. Validierung der Originalinstrumente überträgt sich nicht automatisch auf diese Übersetzungen, Auswertungswege und das Gesamtsystem.
+> **Beleg:** `.RESEARCH/_inventur/global/berichte/INVENTUR-WS-N042-TERRA.md` §„Dispatcher-Gegenfälle“; `_data/testcenter/tests/itq.json` und `mdq.json` `_translation_note`.
 - **Automatic scoring** with severity classification, color-coded thresholds, and clinical action guides
+
+> **NACHTRAG [P 2026-09-27] — WIDERLEGT**
+> Als pauschale Funktionszusage für alle26 Definitionen trägt dies nicht: acht Methoden fehlen im Dispatcher, und MDQ wird fälschlich über den ITQ-Pfad als CPTSD ausgewertet. Außerdem liefert ein leerer PHQ9-Antwortsatz dasselbe Objekt wie neun Nullantworten einschließlich „Keine Behandlung erforderlich“; das ist ein reproduzierter technischer Fehler, kein klinisches Ergebnis.
+> **Beleg:** `.RESEARCH/_inventur/global/berichte/INVENTUR-WS-N042-TERRA.md` §„Sol-Verifikation“ (zwei reine Scorer-Gegenfalltests in isolierter Kopie, Exit0).
+> **NACHTRAG [C 2026-11-22] — PRÄZISIERT**
+> Seit 2026-11-22 arbeitet der Scorer fail-closed: leere, unvollständige oder ungültige Antworten ergeben `incomplete`/`invalid` statt „Keine Behandlung erforderlich“ (fehlende Antworten werden nie als 0 gewertet); MDQ hat eine eigene Regel (≥ 7 von 13 + Clustering + mäßige/schwere Beeinträchtigung, Item 15 wird erfasst) und läuft nicht mehr über den ITQ-Pfad. Weiterhin nicht auswertbar (`not_implemented`): CRAFFT, CRIES-8, DAST-10, DSM-5-XC Parent, RCADS-25, SCARED-C, SDQ-Self, SNAP-IV-26. Das ist technische Korrektheit eines Forschungsprototyps, keine klinische Validierung.
+> **Beleg:** `tests/test_testcenter_scoring.py`, `tests/test_testcenter_security.py` (61 Tests grün, Mac-Lauf 2026-11-22); Sicherung der Vorfassung unter `_archive/vor_inventur_fix_2026-11-22/`.
 - **Test batteries**: Send multiple tests as a package -- client receives one link and works through all tests sequentially with progress tracking
 - **Link sharing**: Clinician creates session → generates token URL → sends to client → client fills out remotely → clinician views results
 - **Print-friendly output**: Single tests or bundles as printable HTML (pen & paper), with patient header, scoring tables, and references
@@ -117,6 +156,8 @@ pip install flask
 python app.py
 # → http://localhost:5050
 ```
+
+> **Sicherheitsvorgaben (seit 2026-11-22):** Der Testcenter bindet standardmäßig nur an `127.0.0.1` und erzeugt ohne `TESTCENTER_SECRET` pro Start ein Zufallsgeheimnis. Ein Start auf einer anderen Adresse (`TESTCENTER_HOST`) verlangt ein gesetztes `TESTCENTER_SECRET` und keinen Debug-Modus, sonst verweigert `app.py` den Start (Ausnahme nur für isolierte Tests: `TESTCENTER_ALLOW_INSECURE=1`). Fehlt das Modul `disclaimer`, startet die App nicht (nur Tests: `TESTCENTER_ALLOW_NO_DISCLAIMER=1`). Session-Links sind Bearer-Token (128 Bit); es gibt keine Benutzeranmeldung. Für nicht-lokalen Betrieb gehört Authentifizierung und TLS davor. Fehler liefern keine Stacktraces an den Client.
 
 ### Included Instruments
 
@@ -138,6 +179,13 @@ python app.py
 | ISI | 7 | Insomnia | I | Sum (0-28) |
 | PID-5-BF | 25 | Personality traits | II | 5 domains → HiTOP |
 | WHODAS 2.0 | 12 + 3 impact items | Functioning | IV | 12-item sum + impact-day fields |
+
+> **NACHTRAG [P 2026-09-27] — WIDERLEGT**
+> Die drei H1–H3-Impact-Items liegen in `impact_items`, werden aber von Formular und POST-Sammlung, die ausschließlich `items` verarbeiten, nicht erfasst. Der Scorer implementiert die einfache0–48-Summe, nicht die in der JSON-Konfiguration ebenfalls beschriebene komplexe IRT-Auswertung.
+> **Beleg:** `.RESEARCH/_inventur/global/berichte/INVENTUR-WS-N042-TERRA.md` D005/4 und Sol-Verifikation; `_data/testcenter/templates/test_form.html:30`, `app.py:433`, `scoring.py` `_score_simple_sum`.
+> **NACHTRAG [C 2026-11-22] — PRÄZISIERT**
+> Formular und POST-Sammlung erfassen die optionalen Impact-Tage H1–H3 jetzt (Feld `impact_H1…H3`); sie werden getrennt berichtet (`details.impact_days`) und gehen nie in die 0–48-Summe ein. Die komplexe IRT-Auswertung ist weiterhin NICHT implementiert (`details.irt_scoring = not_implemented`); es gilt nur die einfache Summe.
+> **Beleg:** `_data/testcenter/scoring.py` `_score_simple_sum`, `tests/test_testcenter_scoring.py::test_whodas_impact_items_stay_outside_score_and_irt_is_flagged`.
 | PHQ-A | 9 | Adolescent depression | I | Sum (0-27), adolescent cutoff |
 | RCADS-25 | 25 | Child/adolescent anxiety + depression | I | T-score based |
 | SCARED-C | 41 | Child anxiety | I | Sum with dimensional interpretation |
@@ -292,6 +340,10 @@ See [Ausbauplan_Prototyp_V9.md](_results/Ausbauplan_Prototyp_V9.md) for the full
 
 **Completed (Sprint 3 / V10.1 -- Testcenter):**
 - Diagnostic Testcenter: standalone Flask web app with 26 validated instruments
+
+> **NACHTRAG [P 2026-09-27] — PRÄZISIERT**
+> „Completed“ dokumentiert hier den früheren Ausbau-/Definitionsstand, nicht vollständige Auswertungsfunktion oder klinische Validierung aller26 lokalen Fassungen. Die heutigen Dispatcher-, Missingness- und Instrumentenrouting-Gegenfälle sperren eine solche Übernahme bis zur gezielten Reparatur und unabhängigen Prüfung.
+> **Beleg:** `.RESEARCH/_inventur/global/berichte/INVENTUR-WS-N042-TERRA.md` §„Dispatcher-Gegenfälle“ und `BEWEISNOTIZ.md` §„Inventur WS-N042“.
 - Bilingual test definitions (DE/EN) with complete item content and scoring
 - Test batteries: multiple tests as a single client link
 - Print-friendly output for pen & paper administration

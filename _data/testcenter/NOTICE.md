@@ -1,9 +1,15 @@
 # Licensing Notice for Diagnostic Instruments
 
+> **NACHTRAGS-HINWEIS (Stand 2026-09-27):** Dieses Dokument enthält 4 Nachträge. Alle finden: Suche nach `NACHTRAG [`. Schwerste Stufe: IRREFÜHREND (Abschnitte „Instrument Licenses“ und „Important Notes“). Keine Nutzungs-/klinische Freigabe durch die Inventur.
+
 The test definitions in `tests/` contain item content from validated psychiatric
 screening instruments. Each instrument is published under its own license by
 its original authors. This repository reproduces item content for clinical and
 research use in accordance with each instrument's terms.
+
+> **NACHTRAG [P 2026-09-27] — PRÄZISIERT**
+> Der Text dokumentiert die beabsichtigte Lizenzbeachtung, nicht einen abgeschlossenen Rechtecheck je Version, Sprache und digitaler Nutzungsart. Arbeitsübersetzungen und digitale Reproduktion benötigen eigenständige Nachweise; kostenloser Download ist kein pauschales Änderungs-/Weitergaberecht.
+> **Beleg:** `BEWEISNOTIZ.md` §„Instrumentenrechte“/„Inventur WS-N042“; bestehendes DIAG-RIGHTS-006/#341.
 
 **The MIT license of this repository applies to the software code only
 (scoring engine, web application, templates). It does NOT apply to the
@@ -29,6 +35,19 @@ instrument content itself.**
 | **ISI** | Free for clinical/research use | Morin | Published academic instrument |
 | **PID-5-BF** | Free for clinical/research use | American Psychiatric Association | APA Online Assessment Measures, freely downloadable |
 | **WHODAS 2.0** | Public Domain | World Health Organization | WHO encourages use and adaptation |
+
+> **NACHTRAG [P 2026-09-27] — IRREFÜHREND**
+> Die pauschale Public-Domain-/Adaptationsangabe ist für diese elektronische Nutzung nicht durch die offizielle WHO-Seite gedeckt, die elektronische Datenerfassung und Reproduktion ausdrücklich auf das Lizenzierungsverfahren verweist. Konkrete Nutzungsrechte bleiben offen; daraus wird keine Rechtsverletzung festgestellt.
+> **Beleg:** `.RESEARCH/_inventur/global/berichte/INVENTUR-WS-N042-TERRA.md` Sol-Verifikation; https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/who-disability-assessment-schedule , Abschnitt Licensing.
+
+> **NACHTRAG [P 2026-09-27] — PRÄZISIERT**
+>
+> Historische Gegenquelle: Das WHO-Handbuch von2010, §5.1, enthält eine Public-Domain-Erklärung mit Registrierungs- und Änderungsbedingungen. Die heutige WHO-Seite verweist elektronische Reproduktion auf ein Lizenzierungsverfahren. Daraus folgt weder eine pauschale aktuelle Freigabe dieser lokalen Version/Übersetzung/Nutzung noch der Nachweis einer rückwirkenden Aufhebung früherer Rechte oder einer Rechtsverletzung. Der konkrete Rechteabgleich bleibt DIAG-RIGHTS-006; UNVERIFIED_CITATION bleibt unverändert.
+>
+> **Beleg:** .RESEARCH/_inventur/global/berichte/INVENTUR-WS-N042-ASTRA.md#WHODAS-HISTORIE. Historische Passage: amtlicher WHO-Suchindex, direkter Volltextabruf fehlgeschlagen; aktuelle WHO-Seite direkt eingesehen.
+> **NACHTRAG [C 2026-11-22] — PRÄZISIERT (DIAG-RIGHTS-006-INVENTUR: Status HOLD)**
+> Primärabgleich am 2026-11-22: Die aktuelle WHO-Seite zu WHODAS 2.0 (Abschnitt Online resources) verlangt für „including WHODAS 2.0 in an electronic records or data capture system or reproducing it in any way“ die Lizenzierung über „Licensing WHO Classifications“. Das WHO-Handbuch (Üstün et al., 2010; Online-Fassung 2012) nennt Public Domain mit Registrierung, die Metadaten der Handbuch-Veröffentlichung nennen CC BY-NC-SA 3.0 IGO; beide Aussagen widersprechen sich und ersetzen keine Lizenz für diese elektronische Fassung. Version (12 Items), Sprache (deutsche Arbeitsübersetzung) und Nutzungsart (Testcenter, Druck, Weitergabe) sind nicht belegt. Gebührenfreiheit ist kein Reproduktionsrecht. **Ergebnis: HOLD** — keine Rechtsverletzung festgestellt, keine Freigabe erteilt; Lizenzanfrage bei WHO ist ein Nutzerschritt. Die Feldangabe `license` in `tests/whodas12.json` wurde entsprechend auf HOLD gesetzt (Originalwert: „Public Domain (WHO)“).
+> **Beleg:** https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/who-disability-assessment-schedule (abgerufen 2026-11-22); https://www.who.int/publications/i/item/measuring-health-and-disability-manual-for-who-disability-assessment-schedule-(-whodas-2.0) .
 | **PHQ-A** | Public Domain | Pfizer / Johnson, Harris, Spitzer, Williams | Adolescent PHQ adaptation published for clinical and research use |
 | **RCADS-25** | Limited non-commercial clinical/research/educational use | UCLA Child FIRST / Chorpita lab | Free within UCLA's stated non-commercial terms; no item modification |
 | **SCARED-C** | Free for clinical and research use | Boris Birmaher et al. | Reproduction allowed with unchanged wording |
@@ -56,6 +75,10 @@ checked against the official validated German instrument before clinical use.
 
 - **Clinical use only.** These instruments are screening tools, not diagnostic
   instruments. Results must be interpreted by qualified mental health professionals.
+
+> **NACHTRAG [P 2026-09-27] — IRREFÜHREND**
+> „Clinical use only“ ist keine Freigabe dieses lokalen Forschungsprototyps für klinischen Betrieb und widerspricht als Projektzweck der README-Abgrenzung. Lokales Scoring, Arbeitsübersetzungen, Missingness- und Routingfehler sowie klinische Validierung müssen getrennt geprüft bleiben; CLOSED/pausiert wird nicht aufgehoben.
+> **Beleg:** `README.md` Research-use-only-/Testcenter-Nachträge; `BEWEISNOTIZ.md` §„Inventur WS-N042“.
 - **No modification of items.** The item content reproduces the original published
   versions. Modified versions may invalidate psychometric properties.
 - **Attribution.** When using results from these instruments, cite the original
