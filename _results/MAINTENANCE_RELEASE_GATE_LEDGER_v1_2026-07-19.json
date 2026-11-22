@@ -1,0 +1,161 @@
+{
+  "ledger_schema": "diagnostic-maintenance-release-gate/v1",
+  "taskplan_ids": [336, 344],
+  "as_of": "2026-07-19",
+  "project": "!!!PP__Diagnostic",
+  "project_status": "CLOSED / paused / PP-maintenance",
+  "reactivation_authorized": false,
+  "evidence_boundary": {
+    "public_metadata_refresh_performed": false,
+    "git_fetch_performed": false,
+    "external_write_performed": false,
+    "reason": "This bundle is a local readiness preflight. Live public metadata checks, push and upload require a separately authorized release run."
+  },
+  "recorded_release_baseline": {
+    "version": "7.0",
+    "zenodo_record": "21311927",
+    "version_doi": "10.5281/zenodo.21311927",
+    "concept_record": "18736725",
+    "concept_doi": "10.5281/zenodo.18736725",
+    "resource_type": "software",
+    "record_license": "CC-BY-4.0",
+    "release_commit": "3e7f2ca",
+    "last_project_documented_live_verification": "2026-07-11",
+    "current_live_status": "not_refreshed_in_this_bundle"
+  },
+  "canonical_repository": {
+    "url": "https://github.com/um-bruch/multiaxial-diagnostic-system",
+    "configured_origin": "https://github.com/um-bruch/multiaxial-diagnostic-system.git",
+    "branch": "master",
+    "local_head": "1e44fa9",
+    "cached_origin_master": "1e44fa9",
+    "cached_ahead": 0,
+    "cached_behind": 0,
+    "tracking_ref_freshness": "not_refreshed_in_this_bundle",
+    "legacy_repository_label": "research-line/multiaxial-diagnostic-system",
+    "legacy_status": "historical_redirect_only_do_not_publish_as_canonical"
+  },
+  "claim_ceiling": {
+    "allowed": [
+      "technical design",
+      "software feasibility",
+      "documentation and audit structure",
+      "catalogue-binding provenance"
+    ],
+    "forbidden_without_new_evidence": [
+      "clinical validity",
+      "diagnostic accuracy",
+      "patient benefit",
+      "interoperability conformance",
+      "medical-device approval",
+      "autonomous diagnosis or therapy"
+    ],
+    "dci_status": "hypothesis-generating audit index only"
+  },
+  "license_contract": {
+    "repository_software": "MIT",
+    "paper_and_recorded_release_bundle": "CC-BY-4.0",
+    "test_instruments": "individual upstream terms; unresolved items remain HOLD",
+    "classification_catalogues": "upstream-specific; see NOTICE and provider provenance"
+  },
+  "post_v7_repository_commits": [
+    {
+      "commit": "cb086b2",
+      "effect": "English paper style maintenance and rebuilt EN/combined PDFs"
+    },
+    {
+      "commit": "2c60930",
+      "effect": "German paper synchronized to the maintained English wording and rebuilt GER/combined PDFs"
+    },
+    {
+      "commit": "f5818a7",
+      "effect": "EN/GER claim hardening and rebuilt EN/GER/combined PDFs"
+    },
+    {
+      "commit": "1e44fa9",
+      "effect": "research planning files kept private through managed gitignore rules"
+    }
+  ],
+  "current_local_artifacts": {
+    "paper_version_label": "v5 files used by the recorded v7.0 release line",
+    "pages": {
+      "en": 44,
+      "ger": 47,
+      "combined": 91
+    },
+    "sha256": {
+      "paper/Review_Multiaxiale_Diagnostik_v5_en.pdf": "9B2966DC0F817838A4852FCC588DCBE5DB3FE9AA8EEF9AFCDED4EF695AAF93D2",
+      "paper/Review_Multiaxiale_Diagnostik_v5_ger.pdf": "E6889F5EA1E2075748239F7CBFCD3FE4ABEEF0A6D10BE796767C7F8233BB7DE6",
+      "paper/Review_Multiaxiale_Diagnostik_v5_kombi.pdf": "67F458014DC7696250DB3E5CED24CD0FF5CF293B99E6147ACB2151A71B805439"
+    },
+    "repository_vs_recorded_v7_release_commit": "different_after_post_v7_maintenance_commits",
+    "zenodo_file_parity": "not_checked_in_this_bundle"
+  },
+  "verification": {
+    "pytest": "26 passed",
+    "section_hierarchy": "EN 52 / GER 52; command sequence equal",
+    "bibliography_items": "EN 61 / GER 61; key sets equal",
+    "active_citation_keys": "EN 60 / GER 59; not equal",
+    "active_citation_difference": "Achenbach2001 is cited in EN but only listed in the GER bibliography",
+    "pdf_pages": "44 / 47 / 91",
+    "paper_or_software_modified_by_this_bundle": false
+  },
+  "catalogue_source_disposition": {
+    "path": "_results/QUELLENCHECK_KATALOGQUELLEN_2026-06-28.md",
+    "sha256": "BBFB12C6B70CC029E26C87E4E9C33F86E12072B3A43B0759054F9317F0B33E82",
+    "git_status": "pre-existing untracked file",
+    "decision_status": "pending DIAG-META-003 / TASKPLAN #338",
+    "release_use": "HOLD until an explicit keep-private, archive, reject or integrate decision exists"
+  },
+  "gate_results": [
+    {
+      "gate": "closed_project_state",
+      "status": "PASS",
+      "evidence": "AKTIONSPLAN redirect and PROJEKTPLAN retain CLOSED / paused / PP-maintenance"
+    },
+    {
+      "gate": "canonical_repository",
+      "status": "PASS_LOCAL",
+      "evidence": "configured origin, README and CITATION.cff use um-bruch/multiaxial-diagnostic-system"
+    },
+    {
+      "gate": "recorded_v7_metadata",
+      "status": "PASS_RECORDED_NOT_LIVE_REFRESHED",
+      "evidence": "project release history records v7.0 / 21311927 / 3e7f2ca"
+    },
+    {
+      "gate": "github_zenodo_artifact_parity",
+      "status": "HOLD",
+      "evidence": "repository paper artifacts changed after release commit 3e7f2ca; no current Zenodo download/readback authorized"
+    },
+    {
+      "gate": "de_en_sync",
+      "status": "HOLD",
+      "evidence": "section hierarchy and bibliography inventories match, but active citation use differs by Achenbach2001"
+    },
+    {
+      "gate": "catalogue_source_disposition",
+      "status": "HOLD",
+      "evidence": "pre-existing untracked report awaits TASKPLAN #338 decision"
+    },
+    {
+      "gate": "orcid_readiness",
+      "status": "HOLD",
+      "evidence": "manual work-record decision remains TASKPLAN #338; no portal write authorized"
+    },
+    {
+      "gate": "explicit_release_authorization",
+      "status": "HOLD",
+      "evidence": "no user approval for a new maintenance version, push or upload"
+    }
+  ],
+  "overall_release_readiness": "HOLD",
+  "required_before_any_future_release": [
+    "run a separately authorized live GitHub and Zenodo metadata/file readback",
+    "resolve the EN/GER active-citation drift or explicitly document an accepted language-specific citation difference",
+    "complete the catalogue-source and ORCID disposition under TASKPLAN #338",
+    "choose a maintenance version and changelog only with explicit user approval",
+    "rerun tests, DE/EN parity, license/source checks and artifact hashes on the exact release candidate",
+    "obtain explicit approval before push or upload"
+  ]
+}
