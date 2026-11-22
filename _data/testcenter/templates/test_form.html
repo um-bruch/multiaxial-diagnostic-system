@@ -98,6 +98,46 @@
                     </div>
                     {% endfor %}
 
+                    {# Impairment item outside items[] (MDQ item 15): required, part of the screening rule #}
+                    {% if test.get('impairment_item') %}
+                    {% set imp = test.impairment_item %}
+                    <div class="card mb-3 test-item" id="item-card-{{ imp.number }}">
+                        <div class="card-body">
+                            <p class="mb-2"><strong>{{ imp.number }}.</strong> {{ t(imp.text, lang) }}</p>
+                            <div class="btn-group-vertical w-100" role="group">
+                                {% for opt in imp.response_options %}
+                                <input type="radio" class="btn-check"
+                                       name="item_{{ imp.number }}"
+                                       id="item_{{ imp.number }}_{{ opt.value }}"
+                                       value="{{ opt.value }}" required autocomplete="off">
+                                <label class="btn btn-outline-secondary text-start"
+                                       for="item_{{ imp.number }}_{{ opt.value }}">
+                                    <span class="badge bg-light text-dark me-2">{{ opt.value }}</span>
+                                    {{ t(opt.label, lang) }}
+                                </label>
+                                {% endfor %}
+                            </div>
+                        </div>
+                    </div>
+                    {% endif %}
+
+                    {# Impact-day items (WHODAS H1-H3): optional, reported separately, never part of the item score #}
+                    {% for imp_day in test.get('impact_items', []) %}
+                    <div class="card mb-3 border-secondary">
+                        <div class="card-body">
+                            <p class="mb-2"><strong>{{ imp_day.code }}.</strong> {{ t(imp_day.text, lang) }}</p>
+                            <input type="number" class="form-control w-auto d-inline-block"
+                                   name="impact_{{ imp_day.code }}"
+                                   min="{{ (imp_day.get('range') or [0, 30])[0] }}"
+                                   max="{{ (imp_day.get('range') or [0, 30])[1] }}"
+                                   placeholder="{{ (imp_day.get('range') or [0, 30])[0] }}-{{ (imp_day.get('range') or [0, 30])[1] }}">
+                            <small class="text-muted ms-2">
+                                {{ 'optional, not part of the 0-48 score' if lang == 'en' else 'optional, nicht Teil des 0-48-Scores' }}
+                            </small>
+                        </div>
+                    </div>
+                    {% endfor %}
+
                     {# Supplementary item (PHQ-9) #}
                     {% if test.get('supplementary_item') %}
                     <div class="card mb-3 border-info">
@@ -128,7 +168,7 @@
                     <div class="progress mt-3" style="height: 8px;">
                         <div class="progress-bar" id="progressBar" style="width: 0%"></div>
                     </div>
-                    <small class="text-muted" id="progressText">0 / {{ test['items']|length }}</small>
+                    <small class="text-muted" id="progressText">0 / {{ test['items']|length + (1 if test.get('impairment_item') else 0) }}</small>
                 </form>
             </div>
         </div>
@@ -138,7 +178,7 @@
 
 {% block scripts %}
 <script>
-const totalItems = {{ test['items']|length }};
+const totalItems = {{ test['items']|length + (1 if test.get('impairment_item') else 0) }};
 
 function updateProgress() {
     let answered = 0;

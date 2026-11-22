@@ -57,9 +57,13 @@
   ],
   "scoring": {
     "method": "algorithm",
+    "_correction_note": {
+      "de": "Korrektur 2026-11-22 (DIAG-ITQ-DOC-001): Die Beschreibung nannte bis dahin 'Score >2'. Der Code (scoring.py) wertet seit jeher 'Score >= 2' (Schwelle 2 = 'mäßig' oder höher), und die Primärquelle (Cloitre et al. 2018, Acta Psychiatr Scand, DOI 10.1111/acps.12956) nennt ebenfalls >= 2. Die Prosa wurde an Code und Quelle angeglichen; es ist keine Änderung der Auswertung. Keine lokale klinische Validierung behauptet.",
+      "en": "Correction 2026-11-22 (DIAG-ITQ-DOC-001): The description previously said 'score >2'. The code (scoring.py) has always applied 'score >= 2' (threshold 2 = 'moderately' or higher), and the primary source (Cloitre et al. 2018, Acta Psychiatr Scand, DOI 10.1111/acps.12956) also states >= 2. The prose was aligned with code and source; the scoring itself is unchanged. No local clinical validation is claimed."
+    },
     "description": {
-      "de": "ICD-11 Algorithmus: PTBS = mind. 1 Re-Erleben (P1 oder P2) >2 UND mind. 1 Vermeidung (P3 oder P4) >2 UND mind. 1 Bedrohung (P5 oder P6) >2 UND mind. 1 PTBS-Funktionsbeeinträchtigung (P7, P8 oder P9) >2. KPTBS = PTBS-Kriterien + mind. 1 AD (C1 oder C2) >2 + mind. 1 NSC (C3 oder C4) >2 + mind. 1 DR (C5 oder C6) >2 + mind. 1 DSO-Funktionsbeeinträchtigung (C7, C8 oder C9) >2. Endorsement-Schwelle ist Score >2.",
-      "en": "ICD-11 Algorithm: PTSD = at least 1 Re-experiencing (P1 or P2) >2 AND at least 1 Avoidance (P3 or P4) >2 AND at least 1 Sense of Threat (P5 or P6) >2 AND at least 1 PTSD functional impairment (P7, P8 or P9) >2. CPTSD = PTSD criteria + at least 1 AD (C1 or C2) >2 + at least 1 NSC (C3 or C4) >2 + at least 1 DR (C5 or C6) >2 + at least 1 DSO functional impairment (C7, C8 or C9) >2. Endorsement threshold is score >2."
+      "de": "ICD-11 Algorithmus: PTBS = mind. 1 Re-Erleben (P1 oder P2) ≥2 UND mind. 1 Vermeidung (P3 oder P4) ≥2 UND mind. 1 Bedrohung (P5 oder P6) ≥2 UND mind. 1 PTBS-Funktionsbeeinträchtigung (P7, P8 oder P9) ≥2. KPTBS = PTBS-Kriterien + mind. 1 AD (C1 oder C2) ≥2 + mind. 1 NSC (C3 oder C4) ≥2 + mind. 1 DR (C5 oder C6) ≥2 + mind. 1 DSO-Funktionsbeeinträchtigung (C7, C8 oder C9) ≥2. Endorsement-Schwelle ist Score ≥2.",
+      "en": "ICD-11 Algorithm: PTSD = at least 1 Re-experiencing (P1 or P2) ≥2 AND at least 1 Avoidance (P3 or P4) ≥2 AND at least 1 Sense of Threat (P5 or P6) ≥2 AND at least 1 PTSD functional impairment (P7, P8 or P9) ≥2. CPTSD = PTSD criteria + at least 1 AD (C1 or C2) ≥2 + at least 1 NSC (C3 or C4) ≥2 + at least 1 DR (C5 or C6) ≥2 + at least 1 DSO functional impairment (C7, C8 or C9) ≥2. Endorsement threshold is score ≥2."
     },
     "subscales": [
       {"id": "re_experiencing", "name": {"de": "Wiedererleben (Re)", "en": "Re-experiencing (Re)"}, "items": [1, 2], "range": [0, 8]},

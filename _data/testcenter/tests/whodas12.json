@@ -5,7 +5,11 @@
   "version": "2.0",
   "authors": "WHO (Üstün, Kostanjsek, Chatterji, Rehm)",
   "year": 2010,
-  "license": "Public Domain (WHO)",
+  "license": "WHO (Nutzungsrechte für elektronische Erfassung/Reproduktion ungeklärt - HOLD, siehe NOTICE.md)",
+  "_license_note": {
+    "de": "Rechteprüfung 2026-11-22 (DIAG-RIGHTS-006-INVENTUR): Die frühere Angabe 'Public Domain (WHO)' ist nicht durch die aktuelle WHO-Seite gedeckt, die für die Einbindung in elektronische Datenerfassungssysteme und jede Reproduktion auf das Lizenzierungsverfahren verweist. Das WHO-Handbuch (2012) nennt Public Domain mit Registrierung, die Handbuch-Metadaten nennen CC BY-NC-SA 3.0 IGO. Version, Sprache (deutsche Arbeitsübersetzung) und Nutzungsart sind nicht belegt. Gebührenfreiheit bedeutet nicht Reproduktionsrecht. Status: HOLD; keine Rechtsverletzung festgestellt, keine Freigabe erteilt.",
+    "en": "Rights check 2026-11-22 (DIAG-RIGHTS-006-INVENTUR): the earlier 'Public Domain (WHO)' statement is not backed by the current WHO page, which refers inclusion in electronic data capture systems and any reproduction to its licensing process. The WHO manual (2012) states public domain with registration, while the manual's metadata state CC BY-NC-SA 3.0 IGO. Version, language (German working translation) and kind of use are not evidenced. Free of charge does not imply a right to reproduce. Status: HOLD; no infringement established, no clearance granted."
+  },
   "domain": {"de": "Funktionalität / Behinderung", "en": "Functioning / Disability"},
   "axis": "IV",
   "hitop_spectrum": null,

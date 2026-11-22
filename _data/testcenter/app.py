@@ -11,12 +11,14 @@ Usage:
 """
 import json
 import os
+import secrets
 import sqlite3
 import uuid
 from datetime import datetime, timedelta, timezone
 
 from flask import (Flask, abort, g, jsonify, redirect, render_template,
                    request, url_for)
+from werkzeug.exceptions import HTTPException
 
 import config
 import scoring as scoring_engine
@@ -24,28 +26,38 @@ import scoring as scoring_engine
 app = Flask(__name__)
 app.secret_key = config.SECRET_KEY
 
-# First-start acknowledgement gate (MDR-Abgrenzung).
-# Registers /disclaimer and a before_request hook that redirects users
-# there until they confirm the four mandatory items.
-try:
-    from disclaimer import register_disclaimer  # type: ignore
-    register_disclaimer(app)
-except ImportError:
-    logging.getLogger(__name__).warning(
-        "Disclaimer module not found — gate disabled. "
-        "README/NOTICE still apply."
-    )
-
 import logging
 import traceback as _tb
 logging.basicConfig(level=logging.DEBUG, force=True)
 logger = logging.getLogger(__name__)
 
+# First-start acknowledgement gate (MDR-Abgrenzung).
+# Registers /disclaimer and a before_request hook that redirects users
+# there until they confirm the four mandatory items.
+# Fail-closed (DIAG-TC-SEC-001): without the disclaimer module the app refuses
+# to start. Only isolated tests may opt out via TESTCENTER_ALLOW_NO_DISCLAIMER=1.
+try:
+    from disclaimer import register_disclaimer  # type: ignore
+    register_disclaimer(app)
+except ImportError:
+    if os.environ.get("TESTCENTER_ALLOW_NO_DISCLAIMER", "").lower() in ("1", "true", "yes"):
+        logger.warning("Disclaimer module not found - gate disabled by "
+                       "TESTCENTER_ALLOW_NO_DISCLAIMER (isolated test only).")
+    else:
+        raise RuntimeError(
+            "Disclaimer module not found - refusing to start (fail-closed). "
+            "Set TESTCENTER_ALLOW_NO_DISCLAIMER=1 only for isolated tests."
+        ) from None
+
 
 @app.errorhandler(Exception)
 def _handle_error(e):
+    # HTTP errors (404, 400, ...) keep their own status; real exceptions are
+    # logged server-side and never echoed to the client (no stack trace leak).
+    if isinstance(e, HTTPException):
+        return e
     logger.error("Unhandled exception: %s\n%s", e, _tb.format_exc())
-    return f"<pre>{_tb.format_exc()}</pre>", 500
+    return "Internal server error", 500
 
 _db_initialized = False
 
@@ -152,6 +164,22 @@ def get_test(test_id: str) -> dict | None:
     return tests.get(test_id)
 
 
+def _int_or_400(value):
+    """Parse a form/JSON value as int or abort with 400 (no 500 with a trace)."""
+    try:
+        return int(str(value).strip())
+    except (TypeError, ValueError):
+        abort(400)
+
+
+def _new_token() -> str:
+    """Bearer token for session/battery links: 128 bit, URL-safe (DIAG-TC-SEC-001).
+
+    Old tokens were uuid4()[:12] (~44 bit). Existing rows keep their old tokens.
+    """
+    return secrets.token_urlsafe(16)
+
+
 def t(obj, lang="de"):
     """Extract localized text from a bilingual dict."""
     if isinstance(obj, dict):
@@ -245,7 +273,7 @@ def create_battery():
             return render_template("create_battery.html", tests=tests,
                                    lang=lang, t=t, error=True)
 
-        bat_id = str(uuid.uuid4())[:12]
+        bat_id = _new_token()
         now = datetime.now(timezone.utc).isoformat()
 
         db = get_db()
@@ -257,7 +285,7 @@ def create_battery():
 
         # Create individual sessions for each test, linked to battery
         for tid in selected:
-            token = str(uuid.uuid4())[:12]
+            token = _new_token()
             db.execute(
                 "INSERT INTO sessions (id, test_id, client_name, language, "
                 "created_at, status, battery_id) VALUES (?, ?, ?, ?, ?, 'pending', ?)",
@@ -380,7 +408,7 @@ def create_session():
         if test_id not in tests:
             abort(400)
 
-        token = str(uuid.uuid4())[:12]
+        token = _new_token()
         now = datetime.now(timezone.utc).isoformat()
 
         db = get_db()
@@ -435,22 +463,42 @@ def client_test(token):
             # Standard response
             val = request.form.get(f"item_{key}")
             if val is not None:
-                responses[key] = int(val)
+                responses[key] = _int_or_400(val)
 
             # Endorsement + distress (PQ-16 style)
             endorse_val = request.form.get(f"item_{key}_endorsed")
             if endorse_val is not None:
-                responses[f"{key}_endorsed"] = int(endorse_val)
+                responses[f"{key}_endorsed"] = _int_or_400(endorse_val)
                 distress_val = request.form.get(f"item_{key}_distress", 0)
-                responses[f"{key}_distress"] = int(distress_val)
+                responses[f"{key}_distress"] = _int_or_400(distress_val)
+
+        # Impairment item outside items[] (MDQ item 15)
+        imp_item = tdef.get("impairment_item")
+        if imp_item:
+            imp_key = str(imp_item["number"])
+            imp_val = request.form.get(f"item_{imp_key}")
+            if imp_val is not None:
+                responses[imp_key] = _int_or_400(imp_val)
+
+        # Impact-day items outside the item score (WHODAS H1-H3), optional
+        for imp_day in tdef.get("impact_items", []):
+            code = imp_day.get("code")
+            day_val = request.form.get(f"impact_{code}")
+            if code and day_val not in (None, ""):
+                responses[code] = _int_or_400(day_val)
 
         # Supplementary item (PHQ-9)
         supp = request.form.get("supplementary")
         if supp is not None:
-            responses["supplementary"] = int(supp)
+            responses["supplementary"] = _int_or_400(supp)
 
         # Score
         scores = scoring_engine.score_test(tdef, responses)
+
+        # Fail-closed: incomplete/invalid submissions are not stored as completed
+        # (DIAG-SCORE-COMP-001). The browser form marks all items required.
+        if scores.get("status") in ("incomplete", "invalid"):
+            abort(400)
 
         now = datetime.now(timezone.utc).isoformat()
         db.execute(
@@ -596,12 +644,14 @@ def api_results(token):
 @app.route("/api/score", methods=["POST"])
 def api_score():
     """Score a test without creating a session (for programmatic use)."""
-    data = request.get_json()
-    if not data:
+    data = request.get_json(silent=True)
+    if not isinstance(data, dict):
         abort(400)
 
     test_id = data.get("test_id")
     responses = data.get("responses", {})
+    if not isinstance(responses, dict):
+        abort(400)
 
     tdef = get_test(test_id)
     if not tdef:
@@ -633,6 +683,13 @@ if __name__ == "__main__":
 
     with app.app_context():
         init_db()
+
+    _problems = config.insecure_startup_problems()
+    if _problems:
+        raise SystemExit("Refusing to start (fail-closed): " + "; ".join(_problems)
+                         + ". Set TESTCENTER_SECRET and bind to 127.0.0.1 or put the "
+                         "app behind authentication/TLS; TESTCENTER_ALLOW_INSECURE=1 "
+                         "overrides this for isolated tests only.")
 
     print(f"Diagnostic Testcenter starting on http://{config.HOST}:{config.PORT}")
     print(f"Default language: {config.DEFAULT_LANG}")

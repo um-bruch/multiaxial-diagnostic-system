@@ -809,9 +809,16 @@ def get_remission_factors():
 
 
 def compute_hitop_profile(crosscutting_level1: dict, crosscutting_domains: dict) -> HiTOPProfile:
-    """Compute HiTOP spectrum scores from Cross-Cutting Level 1 data.
+    """Compute a HEURISTIC HiTOP-style profile from Cross-Cutting Level 1 data.
 
-    Mapping (Kotov et al., 2017):
+    Exploratory visualisation only (DIAG-HITOP-001): the max()-per-spectrum rule and
+    the domain-to-spectrum mapping below are an uncalibrated approximation, NOT a
+    validated HiTOP score and not a clinical result. Conceptual background: Kotov
+    et al., 2017 (HiTOP consortium); no primary source prescribes exactly this
+    transformation. Known deviation from the paper text (v5): mania is mapped to
+    Disinhibited Externalizing here, to Thought Disorder in the paper.
+
+    Mapping used here:
       Internalizing = max(Depression, Anxiety, Somatic, Sleep)
       Thought Disorder = max(Psychosis, Dissociation)
       Disinhibited Externalizing = max(Substance, Mania)
