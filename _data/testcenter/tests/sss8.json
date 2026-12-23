@@ -21,8 +21,8 @@
   },
   "item_text_withheld": true,
   "instructions": {
-    "de": "Die Fragetexte sind hier nicht enthalten, weil die Rechte beim Herausgeber liegen. Bitte den Originalbogen verwenden (https://www.uke.de/kliniken-institute/kliniken/psychosomatische-medizin-und-psychotherapie/forschung/arbeitsgruppen/ag_psychometrie-und-instrumentenentwicklung.html) und hier nur die Antworten in derselben Reihenfolge eintragen.",
-    "en": "The item wording is not included here because the rights belong to the publisher. Please use the original form (https://www.uke.de/kliniken-institute/kliniken/psychosomatische-medizin-und-psychotherapie/forschung/arbeitsgruppen/ag_psychometrie-und-instrumentenentwicklung.html) and enter only the answers here, in the same order."
+    "de": "Die Fragetexte sind hier nicht enthalten, weil die Rechte beim Herausgeber liegen. Bitte den Originalbogen verwenden (https://www.uke.de/kliniken-institute/kliniken/psychosomatische-medizin-und-psychotherapie/forschung/downloads/index.html) und hier nur die Antworten in derselben Reihenfolge eintragen.",
+    "en": "The item wording is not included here because the rights belong to the publisher. Please use the original form (https://www.uke.de/kliniken-institute/kliniken/psychosomatische-medizin-und-psychotherapie/forschung/downloads/index.html) and enter only the answers here, in the same order."
   },
   "timeframe": {
     "de": "Letzte 7 Tage",
@@ -232,5 +232,5 @@
   "references": [
     "Gierk B, Kohlmann S, Kroenke K, et al. The somatic symptom scale-8 (SSS-8): a brief measure of somatic symptom burden. JAMA Intern Med. 2014;174(3):399-407. DOI: 10.1001/jamainternmed.2013.12179."
   ],
-  "source_url": "https://www.uke.de/kliniken-institute/kliniken/psychosomatische-medizin-und-psychotherapie/forschung/arbeitsgruppen/ag_psychometrie-und-instrumentenentwicklung.html"
+  "source_url": "https://www.uke.de/kliniken-institute/kliniken/psychosomatische-medizin-und-psychotherapie/forschung/downloads/index.html"
 }
