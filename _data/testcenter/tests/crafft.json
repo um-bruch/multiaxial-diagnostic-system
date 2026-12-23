@@ -16,9 +16,10 @@
     "de": "Kurzes, validiertes Screening-Instrument für problematischen Alkohol- und Drogengebrauch bei Jugendlichen (12-21 Jahre). Besteht aus Teil A (Häufigkeits-Items zu Alkohol, Cannabis und anderen Substanzen im letzten Jahr) und Teil B (6 CRAFFT-Items zur Risikoabschätzung). Die '+N' Erweiterung erfasst Nikotin-/E-Zigaretten-Gebrauch.",
     "en": "Brief, validated screening instrument for problematic alcohol and drug use in adolescents (ages 12-21). Consists of Part A (past-year frequency items for alcohol, cannabis, and other substances) and Part B (6 CRAFFT items for risk assessment). The '+N' extension captures nicotine/e-cigarette use."
   },
+  "item_text_withheld": true,
   "instructions": {
-    "de": "Bitte beantworte die folgenden Fragen ehrlich. Deine Antworten sind vertraulich.",
-    "en": "Please answer the following questions honestly. Your answers are confidential."
+    "de": "Die Fragetexte sind hier nicht enthalten, weil die Rechte beim Herausgeber liegen. Bitte den Originalbogen verwenden (https://crafft.org/) und hier nur die Antworten in derselben Reihenfolge eintragen.",
+    "en": "The item wording is not included here because the rights belong to the publisher. Please use the original form (https://crafft.org/) and enter only the answers here, in the same order."
   },
   "timeframe": {"de": "Letzte 12 Monate", "en": "Past 12 months"},
   "response_options": [
@@ -40,16 +41,16 @@
     }
   ],
   "items": [
-    {"number": 1, "section": "part_a", "text": {"de": "An wie vielen Tagen hast du in den letzten 12 Monaten Alkohol getrunken (mehr als ein paar Schlucke)?", "en": "During the past 12 months, on how many days did you drink more than a few sips of beer, wine, or any drink containing alcohol?"}},
-    {"number": 2, "section": "part_a", "text": {"de": "An wie vielen Tagen hast du in den letzten 12 Monaten Cannabis (Marihuana, Haschisch) konsumiert?", "en": "During the past 12 months, on how many days did you use any marijuana (cannabis, weed, oil, wax, or hash)?"}},
-    {"number": 3, "section": "part_a", "text": {"de": "An wie vielen Tagen hast du in den letzten 12 Monaten etwas anderes konsumiert, um 'high' zu werden (illegale Drogen, verschreibungspflichtige oder rezeptfreie Medikamente, andere Substanzen)?", "en": "During the past 12 months, on how many days did you use anything else to get high (like other illegal drugs, prescription or over-the-counter medications, or things that you sniff, huff, vape, or inject)?"}},
-    {"number": 4, "section": "part_b", "text": {"de": "C – Bist du jemals in einem AUTO mitgefahren, das von jemandem (einschließlich dir selbst) gefahren wurde, der 'high' war oder Alkohol oder Drogen konsumiert hatte?", "en": "C – Have you ever ridden in a CAR driven by someone (including yourself) who was 'high' or had been using alcohol or drugs?"}},
-    {"number": 5, "section": "part_b", "text": {"de": "R – Benutzt du jemals Alkohol oder Drogen, um dich zu ENTSPANNEN, dich besser zu fühlen oder dazuzugehören?", "en": "R – Do you ever use alcohol or drugs to RELAX, feel better about yourself, or fit in?"}},
-    {"number": 6, "section": "part_b", "text": {"de": "A – Benutzt du jemals Alkohol oder Drogen, wenn du ALLEIN bist?", "en": "A – Do you ever use alcohol or drugs while you are by yourself, or ALONE?"}},
-    {"number": 7, "section": "part_b", "text": {"de": "F – VERGISST du jemals Dinge, die du getan hast, während du Alkohol oder Drogen konsumiert hast?", "en": "F – Do you ever FORGET things you did while using alcohol or drugs?"}},
-    {"number": 8, "section": "part_b", "text": {"de": "F – Sagen deine FAMILIE oder FREUNDE jemals, dass du deinen Alkohol- oder Drogenkonsum reduzieren solltest?", "en": "F – Do your FAMILY or FRIENDS ever tell you that you should cut down on your drinking or drug use?"}},
-    {"number": 9, "section": "part_b", "text": {"de": "T – Bist du jemals in SCHWIERIGKEITEN geraten, während du Alkohol oder Drogen konsumiert hast?", "en": "T – Have you ever gotten into TROUBLE while you were using alcohol or drugs?"}},
-    {"number": 10, "section": "part_b_n", "text": {"de": "+N – Hast du jemals Tabak oder Nikotin geraucht oder gedampft (E-Zigaretten, Vape Pens, JUUL, Wasserpfeife, Zigaretten)?", "en": "+N – Have you ever used tobacco or nicotine, such as smoking or vaping (e-cigarettes, vape pens, JUUL, hookah, cigarettes)?"}}
+    {"number": 1, "section": "part_a", "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}},
+    {"number": 2, "section": "part_a", "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}},
+    {"number": 3, "section": "part_a", "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}},
+    {"number": 4, "section": "part_b", "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}},
+    {"number": 5, "section": "part_b", "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}},
+    {"number": 6, "section": "part_b", "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}},
+    {"number": 7, "section": "part_b", "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}},
+    {"number": 8, "section": "part_b", "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}},
+    {"number": 9, "section": "part_b", "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}},
+    {"number": 10, "section": "part_b_n", "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}}
   ],
   "scoring": {
     "method": "crafft_algorithm",

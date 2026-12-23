@@ -2,7 +2,19 @@
 
 > **NACHTRAGS-HINWEIS (Stand 2026-09-27):** Dieses Dokument enthält 4 Nachträge. Alle finden: Suche nach `NACHTRAG [`. Schwerste Stufe: IRREFÜHREND (Abschnitte „Instrument Licenses“ und „Important Notes“). Keine Nutzungs-/klinische Freigabe durch die Inventur.
 
-The test definitions in `tests/` contain item content from validated psychiatric
+## Item wording not included (since 2026-12-23)
+
+The wording of the questions is **not** part of this repository for nine
+instruments: SDQ (self-report), WHODAS 2.0, RCADS-25, MDQ, CRAFFT 2.1+N, DAST-10, DSM-5 XC Parent, PID-5-BF and CRIES-8.
+Their definitions keep only item numbers, answer values, scoring rules,
+references and a link to the original form (`"item_text_withheld": true`).
+Obtain the original form from its publisher and check its terms for your use
+before entering answers here. The table below states the terms as recorded
+earlier; for these nine instruments it is not a permission to reproduce them.
+
+## Instruments with item content
+
+The other test definitions in `tests/` contain item content from validated psychiatric
 screening instruments. Each instrument is published under its own license by
 its original authors. This repository reproduces item content for clinical and
 research use in accordance with each instrument's terms.
