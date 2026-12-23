@@ -164,3 +164,8 @@ def test_delete_requires_existing_token(client):
     tok = _create_session(client)
     assert client.delete(f"/api/sessions/{tok}").status_code == 200
     assert client.get(f"/api/results/{tok}").status_code == 404
+
+
+@pytest.mark.parametrize("test_id", sorted(f[:-5] for f in os.listdir(os.path.join(TC, "tests")) if f.endswith(".json")))
+def test_detail_page_renders_for_every_instrument(client, test_id):
+    assert client.get(f"/tests/{test_id}").status_code == 200
