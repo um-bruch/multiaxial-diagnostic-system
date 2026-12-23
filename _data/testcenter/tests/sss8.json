@@ -19,9 +19,10 @@
     "de": "Kurzfragebogen zur Erfassung somatischer Symptombelastung. Abgeleitet vom PHQ-15, deckt 4 somatische Symptomcluster ab.",
     "en": "Brief measure of somatic symptom burden. Derived from PHQ-15, covers 4 somatic symptom clusters."
   },
+  "item_text_withheld": true,
   "instructions": {
-    "de": "Wie stark haben Sie in den letzten 7 Tagen unter den folgenden körperlichen Beschwerden gelitten?",
-    "en": "How much have you been bothered by any of the following problems during the past 7 days?"
+    "de": "Die Fragetexte sind hier nicht enthalten, weil die Rechte beim Herausgeber liegen. Bitte den Originalbogen verwenden (https://www.uke.de/kliniken-institute/kliniken/psychosomatische-medizin-und-psychotherapie/forschung/arbeitsgruppen/ag_psychometrie-und-instrumentenentwicklung.html) und hier nur die Antworten in derselben Reihenfolge eintragen.",
+    "en": "The item wording is not included here because the rights belong to the publisher. Please use the original form (https://www.uke.de/kliniken-institute/kliniken/psychosomatische-medizin-und-psychotherapie/forschung/arbeitsgruppen/ag_psychometrie-und-instrumentenentwicklung.html) and enter only the answers here, in the same order."
   },
   "timeframe": {
     "de": "Letzte 7 Tage",
@@ -68,66 +69,42 @@
     {
       "number": 1,
       "cluster": "gastrointestinal",
-      "text": {
-        "de": "Magenbeschwerden oder Verdauungsprobleme",
-        "en": "Stomach or bowel problems"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     },
     {
       "number": 2,
       "cluster": "pain",
-      "text": {
-        "de": "Rücken- oder Gliederschmerzen",
-        "en": "Back pain"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     },
     {
       "number": 3,
       "cluster": "pain",
-      "text": {
-        "de": "Schmerzen in Armen, Beinen oder Gelenken",
-        "en": "Pain in your arms, legs, or joints"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     },
     {
       "number": 4,
       "cluster": "cardiopulmonary",
-      "text": {
-        "de": "Kopfschmerzen",
-        "en": "Headaches"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     },
     {
       "number": 5,
       "cluster": "cardiopulmonary",
-      "text": {
-        "de": "Brustschmerzen oder Kurzatmigkeit",
-        "en": "Chest pain or shortness of breath"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     },
     {
       "number": 6,
       "cluster": "cardiopulmonary",
-      "text": {
-        "de": "Schwindel",
-        "en": "Dizziness"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     },
     {
       "number": 7,
       "cluster": "fatigue",
-      "text": {
-        "de": "Müdigkeit oder Energielosigkeit",
-        "en": "Feeling tired or having low energy"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     },
     {
       "number": 8,
       "cluster": "fatigue",
-      "text": {
-        "de": "Schlafstörungen",
-        "en": "Trouble sleeping"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     }
   ],
   "scoring": {
@@ -255,5 +232,5 @@
   "references": [
     "Gierk B, Kohlmann S, Kroenke K, et al. The somatic symptom scale-8 (SSS-8): a brief measure of somatic symptom burden. JAMA Intern Med. 2014;174(3):399-407. DOI: 10.1001/jamainternmed.2013.12179."
   ],
-  "source_url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/1783305"
+  "source_url": "https://www.uke.de/kliniken-institute/kliniken/psychosomatische-medizin-und-psychotherapie/forschung/arbeitsgruppen/ag_psychometrie-und-instrumentenentwicklung.html"
 }

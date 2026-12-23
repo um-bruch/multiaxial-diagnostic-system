@@ -19,9 +19,10 @@
     "de": "7-Item Selbstbeurteilungsfragebogen zur Erfassung des Schweregrads einer Insomnie. Erfasst Einschlaf-, Durchschlaf- und Früherwachungsprobleme sowie Zufriedenheit und Beeinträchtigung.",
     "en": "7-item self-report measure of insomnia severity. Assesses sleep onset, sleep maintenance, and early morning awakening problems as well as satisfaction and impairment."
   },
+  "item_text_withheld": true,
   "instructions": {
-    "de": "Bitte bewerten Sie den aktuellen Schweregrad (d.h. der letzten 2 Wochen) Ihrer Schlafprobleme.",
-    "en": "Please rate the current (i.e., last 2 weeks) severity of your insomnia problem(s)."
+    "de": "Die Fragetexte sind hier nicht enthalten, weil die Rechte beim Herausgeber liegen. Bitte den Originalbogen verwenden (https://eprovide.mapi-trust.org/isi-insomnia-severity-index/) und hier nur die Antworten in derselben Reihenfolge eintragen.",
+    "en": "The item wording is not included here because the rights belong to the publisher. Please use the original form (https://eprovide.mapi-trust.org/isi-insomnia-severity-index/) and enter only the answers here, in the same order."
   },
   "timeframe": {
     "de": "Letzte 2 Wochen",
@@ -30,10 +31,7 @@
   "items": [
     {
       "number": 1,
-      "text": {
-        "de": "Schwierigkeiten beim Einschlafen",
-        "en": "Difficulty falling asleep"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_options": [
         {
           "value": 0,
@@ -74,10 +72,7 @@
     },
     {
       "number": 2,
-      "text": {
-        "de": "Schwierigkeiten beim Durchschlafen",
-        "en": "Difficulty staying asleep"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_options": [
         {
           "value": 0,
@@ -118,10 +113,7 @@
     },
     {
       "number": 3,
-      "text": {
-        "de": "Probleme mit zu frühem Erwachen",
-        "en": "Problem waking up too early"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_options": [
         {
           "value": 0,
@@ -162,10 +154,7 @@
     },
     {
       "number": 4,
-      "text": {
-        "de": "Wie zufrieden/unzufrieden sind Sie derzeit mit Ihrem Schlaf?",
-        "en": "How satisfied/dissatisfied are you with your current sleep pattern?"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_options": [
         {
           "value": 0,
@@ -206,10 +195,7 @@
     },
     {
       "number": 5,
-      "text": {
-        "de": "In welchem Ausmaß beeinträchtigen Ihre Schlafprobleme Ihr tägliches Funktionieren (z.B. Tagesmüdigkeit, Konzentration, Gedächtnis, Stimmung)?",
-        "en": "How noticeable to others do you think your sleep problem is in terms of impairing the quality of your life?"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_options": [
         {
           "value": 0,
@@ -250,10 +236,7 @@
     },
     {
       "number": 6,
-      "text": {
-        "de": "Wie besorgt/beunruhigt sind Sie über Ihre derzeitigen Schlafprobleme?",
-        "en": "How worried/distressed are you about your current sleep problem?"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_options": [
         {
           "value": 0,
@@ -294,10 +277,7 @@
     },
     {
       "number": 7,
-      "text": {
-        "de": "In welchem Ausmaß beeinträchtigen Ihre Schlafprobleme Ihr tägliches Funktionieren derzeit (z.B. Tagesmüdigkeit, Stimmung, Leistungsfähigkeit bei der Arbeit/bei täglichen Aufgaben, Konzentration, Gedächtnis)?",
-        "en": "To what extent do you consider your sleep problem to currently interfere with your daily functioning (e.g., daytime fatigue, mood, ability to function at work/daily chores, concentration, memory, mood, etc.)?"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_options": [
         {
           "value": 0,
@@ -393,6 +373,6 @@
     "Morin CM. Insomnia: Psychological Assessment and Management. New York: Guilford Press; 1993.",
     "Bastien CH, Vallières A, Morin CM. Validation of the Insomnia Severity Index as an outcome measure for insomnia research. Sleep Med. 2001;2(4):297-307."
   ],
-  "source_url": "https://www.ons.org/sites/default/files/InsomniaSeverityIndex_ISI.pdf",
+  "source_url": "https://eprovide.mapi-trust.org/isi-insomnia-severity-index/",
   "year_validation": 2011
 }

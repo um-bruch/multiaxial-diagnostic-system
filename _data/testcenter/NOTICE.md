@@ -4,13 +4,15 @@
 
 ## Item wording not included (since 2026-12-23)
 
-The wording of the questions is **not** part of this repository for nine
-instruments: SDQ (self-report), WHODAS 2.0, RCADS-25, MDQ, CRAFFT 2.1+N, DAST-10, DSM-5 XC Parent, PID-5-BF and CRIES-8.
+The wording of the questions is **not** part of this repository for 19
+instruments: SDQ (self-report), WHODAS 2.0, RCADS-25, MDQ, CRAFFT 2.1+N, DAST-10, DSM-5 XC Parent, PID-5-BF, CRIES-8,
+AQ-10, C-SSRS, ISI, OCI-R, PQ-16, SCARED-C, SSS-8, SCOFF, SNAP-IV-26 and PHQ-A.
+The same applies to the DSM-5 Level 1 cross-cutting questions for adults in the main application.
 Their definitions keep only item numbers, answer values, scoring rules,
 references and a link to the original form (`"item_text_withheld": true`).
 Obtain the original form from its publisher and check its terms for your use
 before entering answers here. The table below states the terms as recorded
-earlier; for these nine instruments it is not a permission to reproduce them.
+earlier; for these 19 instruments it is not a permission to reproduce them.
 
 ## Instruments with item content
 

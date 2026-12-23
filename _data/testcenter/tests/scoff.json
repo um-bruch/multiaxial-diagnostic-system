@@ -13,9 +13,10 @@
     "de": "5-Fragen Kurzscreening zur Identifikation von Essstörungen. Das Akronym SCOFF steht für die Kernbereiche: Sick, Control, One stone, Fat, Food.",
     "en": "5-question brief screening for eating disorders. The acronym SCOFF represents the core areas: Sick, Control, One stone, Fat, Food."
   },
+  "item_text_withheld": true,
   "instructions": {
-    "de": "Bitte beantworten Sie die folgenden fünf Fragen mit Ja oder Nein.",
-    "en": "Please answer the following five questions with Yes or No."
+    "de": "Die Fragetexte sind hier nicht enthalten, weil die Rechte beim Herausgeber liegen. Bitte den Originalbogen verwenden (https://www.bmj.com/content/319/7223/1467) und hier nur die Antworten in derselben Reihenfolge eintragen.",
+    "en": "The item wording is not included here because the rights belong to the publisher. Please use the original form (https://www.bmj.com/content/319/7223/1467) and enter only the answers here, in the same order."
   },
   "timeframe": {"de": "Aktuell / Allgemein", "en": "Current / General"},
   "response_options": [
@@ -26,42 +27,27 @@
     {
       "number": 1,
       "mnemonic": "S",
-      "text": {
-        "de": "Übergeben Sie sich, weil Sie sich unangenehm voll fühlen? (Sick)",
-        "en": "Do you make yourself Sick because you feel uncomfortably full?"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     },
     {
       "number": 2,
       "mnemonic": "C",
-      "text": {
-        "de": "Haben Sie Angst, die Kontrolle darüber zu verlieren, wie viel Sie essen? (Control)",
-        "en": "Do you worry you have lost Control over how much you eat?"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     },
     {
       "number": 3,
       "mnemonic": "O",
-      "text": {
-        "de": "Haben Sie kürzlich mehr als 6 kg in einem Zeitraum von 3 Monaten abgenommen? (One stone)",
-        "en": "Have you recently lost more than One stone (6.35 kg / 14 lbs) in a 3-month period?"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     },
     {
       "number": 4,
       "mnemonic": "F",
-      "text": {
-        "de": "Glauben Sie, dass Sie zu dick sind, obwohl andere sagen, dass Sie zu dünn sind? (Fat)",
-        "en": "Do you believe yourself to be Fat when others say you are too thin?"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     },
     {
       "number": 5,
       "mnemonic": "F",
-      "text": {
-        "de": "Würden Sie sagen, dass Essen Ihr Leben dominiert? (Food)",
-        "en": "Would you say that Food dominates your life?"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     }
   ],
   "scoring": {
