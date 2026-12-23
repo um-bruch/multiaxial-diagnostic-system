@@ -13,138 +13,91 @@
     "de": "16-Item Screening zur Identifikation eines erhöhten Psychoserisikos. Erfasst prodromale Symptome wie Wahrnehmungsveränderungen, ungewöhnliche Gedankeninhalte und negative Symptome.",
     "en": "16-item screening for identifying elevated psychosis risk. Assesses prodromal symptoms including perceptual disturbances, unusual thought content, and negative symptoms."
   },
+  "item_text_withheld": true,
   "instructions": {
-    "de": "Bitte lesen Sie jede Aussage sorgfältig durch und geben Sie an, ob Sie die beschriebene Erfahrung schon einmal gemacht haben. Wenn ja, geben Sie bitte an, wie belastend diese Erfahrung für Sie war.",
-    "en": "Please read each statement carefully and indicate whether you have ever had the experience described. If yes, please indicate how distressing this experience was for you."
+    "de": "Die Fragetexte sind hier nicht enthalten, weil die Rechte beim Herausgeber liegen. Bitte den Originalbogen verwenden (https://pmc.ncbi.nlm.nih.gov/articles/PMC3713086/) und hier nur die Antworten in derselben Reihenfolge eintragen.",
+    "en": "The item wording is not included here because the rights belong to the publisher. Please use the original form (https://pmc.ncbi.nlm.nih.gov/articles/PMC3713086/) and enter only the answers here, in the same order."
   },
   "timeframe": {"de": "Lebenslang", "en": "Lifetime"},
   "items": [
     {
       "number": 1,
-      "text": {
-        "de": "Ich habe das Gefühl, dass ich nicht ich selbst bin oder dass ein Teil meines Körpers mir nicht gehört",
-        "en": "I feel unreal, or that part of my body does not seem to belong to me"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_type": "binary_plus_distress"
     },
     {
       "number": 2,
-      "text": {
-        "de": "Ich höre manchmal ungewöhnliche Geräusche wie Knallen, Klicken, Zischen, Klatschen oder Klingeln in meinen Ohren",
-        "en": "I sometimes hear unusual sounds like banging, clicking, hissing, clapping or ringing in my ears"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_type": "binary_plus_distress"
     },
     {
       "number": 3,
-      "text": {
-        "de": "Es gibt Zeiten, in denen ich ungewöhnliche oder merkwürdige Gerüche wahrnehme, die andere nicht bemerken",
-        "en": "There are times when I smell or taste things that other people can't smell or taste"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_type": "binary_plus_distress"
     },
     {
       "number": 4,
-      "text": {
-        "de": "Ich fühle mich oft besonders unsicher in großen Menschenmengen",
-        "en": "I often feel that others have it in for me"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_type": "binary_plus_distress"
     },
     {
       "number": 5,
-      "text": {
-        "de": "Ich habe manchmal das Gefühl, dass Dinge oder Ereignisse um mich herum eine besondere Bedeutung für mich haben",
-        "en": "I sometimes feel that things I see on the TV or read in the newspaper have a special meaning for me"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_type": "binary_plus_distress"
     },
     {
       "number": 6,
-      "text": {
-        "de": "Manchmal sieht es so aus, als ob Menschen in ihrer Erscheinung ihre Form verändern oder anders aussehen, als sie sollten",
-        "en": "Sometimes I have felt that I am not in control of my own ideas or thoughts"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_type": "binary_plus_distress"
     },
     {
       "number": 7,
-      "text": {
-        "de": "Ich habe manchmal das Gefühl, dass meine Gedanken nicht ganz meine eigenen sind",
-        "en": "I feel that parts of my body have changed in some way, or that parts of my body are working differently than before"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_type": "binary_plus_distress"
     },
     {
       "number": 8,
-      "text": {
-        "de": "Meine Gedanken sind manchmal so stark, dass ich sie fast hören kann",
-        "en": "My thoughts are sometimes so strong that I can almost hear them"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_type": "binary_plus_distress"
     },
     {
       "number": 9,
-      "text": {
-        "de": "Manchmal sehe ich ungewöhnliche Dinge wie Blitze, Flammen, Lichtgestalten oder geometrische Figuren",
-        "en": "I sometimes see unusual things like flashes, flames, vague figures, or shadows out of the corner of my eye"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_type": "binary_plus_distress"
     },
     {
       "number": 10,
-      "text": {
-        "de": "Ich habe manchmal Angst, den Verstand zu verlieren",
-        "en": "I have had the experience of hearing faint or clear sounds of people or a person muttering or talking when there is no one near me"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_type": "binary_plus_distress"
     },
     {
       "number": 11,
-      "text": {
-        "de": "Ich glaube manchmal, dass ich besondere oder ungewöhnliche Fähigkeiten habe",
-        "en": "I have sometimes felt that I am not in control of my own body"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_type": "binary_plus_distress"
     },
     {
       "number": 12,
-      "text": {
-        "de": "Ich fühle mich manchmal sehr verwirrt darüber, ob das, was ich erlebe, real ist oder nur in meinem Kopf stattfindet",
-        "en": "I have sometimes been so worried about something that I could not sleep at night"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_type": "binary_plus_distress"
     },
     {
       "number": 13,
-      "text": {
-        "de": "Manchmal werden meine Gedanken verwirrt oder durcheinander",
-        "en": "My thinking is sometimes confused or mixed up"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_type": "binary_plus_distress"
     },
     {
       "number": 14,
-      "text": {
-        "de": "Ich habe Überzeugungen, die andere für seltsam oder ungewöhnlich halten",
-        "en": "I have had experiences with the supernatural"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_type": "binary_plus_distress"
     },
     {
       "number": 15,
-      "text": {
-        "de": "Ich fühle mich manchmal so, als ob mein Verstand leer ist",
-        "en": "I have sometimes felt that everyday things might not be real, as if I was in a dream"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_type": "binary_plus_distress"
     },
     {
       "number": 16,
-      "text": {
-        "de": "Ich habe Schwierigkeiten, meine Emotionen oder mein Verhalten zu kontrollieren",
-        "en": "I sometimes see things that other people cannot see"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_type": "binary_plus_distress"
     }
   ],

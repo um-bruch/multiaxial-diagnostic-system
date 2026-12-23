@@ -161,7 +161,7 @@ python app.py
 
 ### Included Instruments
 
-> **Item wording:** For SDQ (self-report), WHODAS 2.0, RCADS-25, MDQ, CRAFFT 2.1+N, DAST-10, DSM-5 XC Parent, PID-5-BF and CRIES-8, the repository contains only numbers, answer values and scoring, not the questions themselves. The same applies to the WHODAS and PID-5 forms in the main application. Use the publisher's original form and enter the answers. See `_data/testcenter/NOTICE.md`.
+> **Item wording:** For SDQ (self-report), WHODAS 2.0, RCADS-25, MDQ, CRAFFT 2.1+N, DAST-10, DSM-5 XC Parent, PID-5-BF, CRIES-8, AQ-10, C-SSRS, ISI, OCI-R, PQ-16, SCARED-C, SSS-8, SCOFF, SNAP-IV-26 and PHQ-A, the repository contains only numbers, answer values and scoring, not the questions themselves. The same applies to the WHODAS, PID-5 and DSM-5 cross-cutting forms in the main application. Use the publisher's original form and enter the answers. See `_data/testcenter/NOTICE.md`.
 
 | Instrument | Items | Domain | Axis | Scoring |
 |-----------|-------|--------|------|---------|

@@ -13,9 +13,10 @@
     "de": "Strukturiertes klinisches Interview zur Erfassung und Klassifikation von Suizidgedanken und suizidalem Verhalten. Screener-Version mit 6 Fragen zur Suizidideation.",
     "en": "Structured clinical assessment for suicidal ideation and behavior. Screener version with 6 questions on suicidal ideation."
   },
+  "item_text_withheld": true,
   "instructions": {
-    "de": "Bitte beantworten Sie die folgenden Fragen mit Ja oder Nein. Die Fragen beziehen sich auf Gedanken und Verhaltensweisen, die Sie möglicherweise hatten.",
-    "en": "Please answer the following questions with Yes or No. The questions relate to thoughts and behaviors you may have experienced."
+    "de": "Die Fragetexte sind hier nicht enthalten, weil die Rechte beim Herausgeber liegen. Bitte den Originalbogen verwenden (https://cssrs.columbia.edu/) und hier nur die Antworten in derselben Reihenfolge eintragen.",
+    "en": "The item wording is not included here because the rights belong to the publisher. Please use the original form (https://cssrs.columbia.edu/) and enter only the answers here, in the same order."
   },
   "timeframe": {"de": "Letzter Monat / Lebenslang", "en": "Past month / Lifetime"},
   "alert": {
@@ -26,10 +27,7 @@
     {
       "number": 1,
       "severity_level": 1,
-      "text": {
-        "de": "Haben Sie sich gewünscht, tot zu sein, oder haben Sie sich gewünscht, einschlafen zu können und nicht mehr aufzuwachen?",
-        "en": "Have you wished you were dead or wished you could go to sleep and not wake up?"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_options": [
         {"value": 0, "label": {"de": "Nein", "en": "No"}},
         {"value": 1, "label": {"de": "Ja", "en": "Yes"}}
@@ -38,10 +36,7 @@
     {
       "number": 2,
       "severity_level": 2,
-      "text": {
-        "de": "Haben Sie tatsächlich daran gedacht, sich das Leben zu nehmen?",
-        "en": "Have you actually had any thoughts of killing yourself?"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_options": [
         {"value": 0, "label": {"de": "Nein", "en": "No"}},
         {"value": 1, "label": {"de": "Ja", "en": "Yes"}}
@@ -50,10 +45,7 @@
     {
       "number": 3,
       "severity_level": 3,
-      "text": {
-        "de": "Haben Sie darüber nachgedacht, wie Sie sich das Leben nehmen könnten (z.B. haben Sie über eine Methode nachgedacht) oder einen Plan dafür ausgearbeitet?",
-        "en": "Have you been thinking about how you might do this (e.g., thought of a method) or worked out a plan?"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_options": [
         {"value": 0, "label": {"de": "Nein", "en": "No"}},
         {"value": 1, "label": {"de": "Ja", "en": "Yes"}}
@@ -63,10 +55,7 @@
     {
       "number": 4,
       "severity_level": 4,
-      "text": {
-        "de": "Hatten Sie die Absicht, danach zu handeln (im Gegensatz zu: Sie hatten zwar Gedanken, aber Sie würden sie definitiv nicht umsetzen)?",
-        "en": "Have you had these thoughts and had some intention of acting on them (as opposed to: you had the thoughts but would definitely not act on them)?"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_options": [
         {"value": 0, "label": {"de": "Nein", "en": "No"}},
         {"value": 1, "label": {"de": "Ja", "en": "Yes"}}
@@ -76,10 +65,7 @@
     {
       "number": 5,
       "severity_level": 5,
-      "text": {
-        "de": "Haben Sie angefangen, die Einzelheiten eines Plans zur Selbsttötung auszuarbeiten oder vorzubereiten? Haben Sie irgendetwas getan, um diesen Plan umzusetzen?",
-        "en": "Have you started to work out or have worked out the details of how to kill yourself? Did you intend to carry out this plan?"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_options": [
         {"value": 0, "label": {"de": "Nein", "en": "No"}},
         {"value": 1, "label": {"de": "Ja", "en": "Yes"}}
@@ -89,18 +75,15 @@
     {
       "number": 6,
       "severity_level": "behavior",
-      "text": {
-        "de": "Haben Sie jemals irgendetwas getan, sich angefangen etwas anzutun, oder etwas vorbereitet, um Ihrem Leben ein Ende zu setzen?",
-        "en": "Have you ever done anything, started to do anything, or prepared to do anything to end your life?"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_options": [
         {"value": 0, "label": {"de": "Nein", "en": "No"}},
         {"value": 1, "label": {"de": "Ja", "en": "Yes"}}
       ],
       "critical": true,
       "sub_questions_if_yes": {
-        "de": "Wenn ja: War dies innerhalb der letzten 3 Monate?",
-        "en": "If yes: Was this within the past 3 months?"
+        "de": "Nachfrage: Wortlaut siehe Originalbogen",
+        "en": "Follow-up: see the original form for the wording"
       }
     }
   ],
