@@ -17,9 +17,10 @@
     "de": "12-Item Kurzversion der WHODAS 2.0 zur Erfassung von Funktionsbeeinträchtigungen über 6 Lebensbereiche. Kulturübergreifend validiert, kompatibel mit ICF.",
     "en": "12-item short version of the WHODAS 2.0 for assessing functional impairment across 6 life domains. Cross-culturally validated, compatible with ICF."
   },
+  "item_text_withheld": true,
   "instructions": {
-    "de": "Dieser Fragebogen erfasst Schwierigkeiten, die Menschen aufgrund von Gesundheitsproblemen haben. Mit Gesundheitsproblemen sind Krankheiten oder andere gesundheitliche Störungen gemeint, die kurz- oder langfristig bestehen, sowie Verletzungen, psychische oder emotionale Probleme und Alkohol- oder Drogenprobleme. Denken Sie bei Ihren Antworten an die letzten 30 Tage.",
-    "en": "This questionnaire asks about difficulties due to health conditions. Health conditions include diseases or illnesses, other health problems that may be short or long lasting, injuries, mental or emotional problems, and problems with alcohol or drugs. Think back over the past 30 days."
+    "de": "Die Fragetexte sind hier nicht enthalten, weil die Rechte beim Herausgeber liegen. Bitte den Originalbogen verwenden (https://www.who.int/classifications/international-classification-of-functioning-disability-and-health/who-disability-assessment-schedule) und hier nur die Antworten in derselben Reihenfolge eintragen.",
+    "en": "The item wording is not included here because the rights belong to the publisher. Please use the original form (https://www.who.int/classifications/international-classification-of-functioning-disability-and-health/who-disability-assessment-schedule) and enter only the answers here, in the same order."
   },
   "timeframe": {"de": "Letzte 30 Tage", "en": "Past 30 days"},
   "response_options": [
@@ -33,125 +34,80 @@
     {
       "number": 1,
       "domain": "mobility",
-      "text": {
-        "de": "Lange Zeit zu stehen, zum Beispiel 30 Minuten?",
-        "en": "Standing for long periods such as 30 minutes?"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     },
     {
       "number": 2,
       "domain": "life_activities",
-      "text": {
-        "de": "Sich um Ihre Haushaltsverantwortlichkeiten zu kümmern?",
-        "en": "Taking care of your household responsibilities?"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     },
     {
       "number": 3,
       "domain": "cognition",
-      "text": {
-        "de": "Eine neue Aufgabe zu lernen, zum Beispiel den Weg zu einem neuen Ort zu finden?",
-        "en": "Learning a new task, for example, learning how to get to a new place?"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     },
     {
       "number": 4,
       "domain": "participation",
-      "text": {
-        "de": "Wie große Schwierigkeiten hatten Sie, an Gemeinschaftsaktivitäten teilzunehmen, zum Beispiel an Festlichkeiten, religiösen oder anderen Aktivitäten?",
-        "en": "How much of a problem did you have joining in community activities, for example festivities, religious or other activities?"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     },
     {
       "number": 5,
       "domain": "participation",
-      "text": {
-        "de": "Wie sehr waren Sie emotional durch Ihre Gesundheitsprobleme beeinträchtigt?",
-        "en": "How much have you been emotionally affected by your health problems?"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     },
     {
       "number": 6,
       "domain": "cognition",
-      "text": {
-        "de": "Sich zehn Minuten lang auf etwas zu konzentrieren?",
-        "en": "Concentrating on doing something for ten minutes?"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     },
     {
       "number": 7,
       "domain": "mobility",
-      "text": {
-        "de": "Eine lange Strecke zu gehen, zum Beispiel einen Kilometer?",
-        "en": "Walking a long distance such as a kilometre (or equivalent)?"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     },
     {
       "number": 8,
       "domain": "self_care",
-      "text": {
-        "de": "Ihren ganzen Körper zu waschen?",
-        "en": "Washing your whole body?"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     },
     {
       "number": 9,
       "domain": "self_care",
-      "text": {
-        "de": "Sich anzuziehen?",
-        "en": "Getting dressed?"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     },
     {
       "number": 10,
       "domain": "getting_along",
-      "text": {
-        "de": "Mit Menschen umzugehen, die Sie nicht kennen?",
-        "en": "Dealing with people you do not know?"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     },
     {
       "number": 11,
       "domain": "getting_along",
-      "text": {
-        "de": "Eine Freundschaft aufrechtzuerhalten?",
-        "en": "Maintaining a friendship?"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     },
     {
       "number": 12,
       "domain": "life_activities",
-      "text": {
-        "de": "Ihre tägliche Arbeit zu erledigen?",
-        "en": "Your day-to-day work?"
-      }
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}
     }
   ],
   "impact_items": [
     {
       "code": "H1",
-      "text": {
-        "de": "An wie vielen Tagen der letzten 30 Tage waren diese Schwierigkeiten insgesamt vorhanden?",
-        "en": "Overall, in the past 30 days, how many days were these difficulties present?"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_type": "days",
       "range": [0, 30]
     },
     {
       "code": "H2",
-      "text": {
-        "de": "An wie vielen Tagen der letzten 30 Tage konnten Sie Ihre üblichen Aktivitäten oder Ihre Arbeit wegen eines Gesundheitsproblems gar nicht ausführen?",
-        "en": "In the past 30 days, for how many days were you totally unable to carry out your usual activities or work because of any health condition?"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_type": "days",
       "range": [0, 30]
     },
     {
       "code": "H3",
-      "text": {
-        "de": "An wie vielen Tagen der letzten 30 Tage haben Sie Ihre üblichen Aktivitäten oder Ihre Arbeit reduziert, ohne vollständig auszufallen?",
-        "en": "In the past 30 days, not counting the days that you were totally unable, for how many days did you cut back or reduce your usual activities or work because of any health condition?"
-      },
+      "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"},
       "response_type": "days",
       "range": [0, 30]
     }

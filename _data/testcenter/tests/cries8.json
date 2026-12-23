@@ -12,17 +12,14 @@
   "age_group": "child_adolescent",
   "age_min": 8,
   "age_max": 18,
-  "_translation_note": {
-    "de": "Englische Items: verbatim aus dem offiziellen CRIES-8 (Children and War Foundation 1998). Deutsche Items: informelle Arbeitsübersetzung. Offizielle Übersetzungen in mehrere Sprachen (Chinesisch, Finnisch, Norwegisch, Niederländisch, Türkisch, Griechisch, Bosnisch, Arabisch, Farsi, Hindi, Tamil) sind über childrenandwar.org verfügbar — bei Bedarf dort anfragen, ob deutsche Version vorliegt.",
-    "en": "English items: verbatim from official CRIES-8 (Children and War Foundation 1998). German items: informal working translation. Official translations in multiple languages available via childrenandwar.org."
-  },
   "description": {
     "de": "8-Item kinderfreundliches Screening-Instrument für Posttraumatische Belastungsstörung (PTBS) bei Kindern/Jugendlichen ≥8 J. Kürzversion der Impact of Events Scale (IES, Horowitz 1979). 4 Items Intrusion (Wiedererleben), 4 Items Vermeidung. Cutoff ≥17 für klinische Verdachtsdiagnose. Empfohlen von der Foundation als primäres Screening-Tool gegenüber dem CRIES-13 (das 5 zusätzliche Arousal-Items hat, aber laut Perrin 2005 nicht besser performt).",
     "en": "8-item child-friendly screening instrument for PTSD in children/adolescents ≥8 y. Short version of the Impact of Events Scale (IES, Horowitz 1979). 4 Intrusion + 4 Avoidance items. Cutoff ≥17 for clinical suspicion. Recommended by the Foundation as primary screening tool over CRIES-13 (which adds 5 arousal items but per Perrin 2005 does not outperform CRIES-8)."
   },
+  "item_text_withheld": true,
   "instructions": {
-    "de": "Unten findest du eine Liste von Aussagen, die Menschen nach belastenden Lebensereignissen oft machen. Bitte kreuze für jeden Punkt an, wie häufig diese Aussagen für dich in den letzten sieben Tagen zutrafen. Wenn sie in dieser Zeit nicht aufgetreten sind, kreuze das Kästchen 'Überhaupt nicht' an.",
-    "en": "Below is a list of comments made by people after stressful life events. Please tick each item showing how frequently these comments were true for you during the past seven days. If they did not occur during that time please tick the 'not at all' box."
+    "de": "Die Fragetexte sind hier nicht enthalten, weil die Rechte beim Herausgeber liegen. Bitte den Originalbogen verwenden (https://www.childrenandwar.org) und hier nur die Antworten in derselben Reihenfolge eintragen.",
+    "en": "The item wording is not included here because the rights belong to the publisher. Please use the original form (https://www.childrenandwar.org) and enter only the answers here, in the same order."
   },
   "timeframe": {"de": "Letzte 7 Tage", "en": "Past 7 days"},
   "response_options": [
@@ -32,14 +29,14 @@
     {"value": 5, "label": {"de": "Oft", "en": "Often"}}
   ],
   "items": [
-    {"number": 1, "subscale": "intrusion", "text": {"de": "Denkst du daran, auch wenn du es gar nicht willst?", "en": "Do you think about it even when you don't mean to?"}},
-    {"number": 2, "subscale": "avoidance", "text": {"de": "Versuchst du, es aus deiner Erinnerung zu verbannen?", "en": "Do you try to remove it from your memory?"}},
-    {"number": 3, "subscale": "intrusion", "text": {"de": "Hast du Wellen starker Gefühle dazu?", "en": "Do you have waves of strong feelings about it?"}},
-    {"number": 4, "subscale": "avoidance", "text": {"de": "Hältst du dich von Dingen fern, die dich daran erinnern (z.B. bestimmte Orte oder Situationen)?", "en": "Do you stay away from reminders of it (e.g. places or situations)?"}},
-    {"number": 5, "subscale": "avoidance", "text": {"de": "Versuchst du, nicht darüber zu sprechen?", "en": "Do you try not to talk about it?"}},
-    {"number": 6, "subscale": "intrusion", "text": {"de": "Tauchen Bilder davon plötzlich vor deinen Augen auf?", "en": "Do pictures about it pop into your mind?"}},
-    {"number": 7, "subscale": "intrusion", "text": {"de": "Bringen dich andere Dinge immer wieder dazu, daran zu denken?", "en": "Do other things keep making you think about it?"}},
-    {"number": 8, "subscale": "avoidance", "text": {"de": "Versuchst du, nicht daran zu denken?", "en": "Do you try not to think about it?"}}
+    {"number": 1, "subscale": "intrusion", "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}},
+    {"number": 2, "subscale": "avoidance", "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}},
+    {"number": 3, "subscale": "intrusion", "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}},
+    {"number": 4, "subscale": "avoidance", "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}},
+    {"number": 5, "subscale": "avoidance", "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}},
+    {"number": 6, "subscale": "intrusion", "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}},
+    {"number": 7, "subscale": "intrusion", "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}},
+    {"number": 8, "subscale": "avoidance", "text": {"de": "Wortlaut siehe Originalbogen", "en": "See the original form for the wording"}}
   ],
   "scoring": {
     "method": "subscale_sum",

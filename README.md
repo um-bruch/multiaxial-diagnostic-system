@@ -161,6 +161,8 @@ python app.py
 
 ### Included Instruments
 
+> **Item wording:** For SDQ (self-report), WHODAS 2.0, RCADS-25, MDQ, CRAFFT 2.1+N, DAST-10, DSM-5 XC Parent, PID-5-BF and CRIES-8, the repository contains only numbers, answer values and scoring, not the questions themselves. The same applies to the WHODAS and PID-5 forms in the main application. Use the publisher's original form and enter the answers. See `_data/testcenter/NOTICE.md`.
+
 | Instrument | Items | Domain | Axis | Scoring |
 |-----------|-------|--------|------|---------|
 | PHQ-9 | 9 | Depression | I | Sum (0-27), cutoff ≥10 |
@@ -189,7 +191,7 @@ python app.py
 | PHQ-A | 9 | Adolescent depression | I | Sum (0-27), adolescent cutoff |
 | RCADS-25 | 25 | Child/adolescent anxiety + depression | I | T-score based |
 | SCARED-C | 41 | Child anxiety | I | Sum with dimensional interpretation |
-| SDQ Self/Parent | 25 | Psychosocial screening | I | Total difficulties + subscales |
+| SDQ Self | 25 | Psychosocial screening | I | Total difficulties + subscales |
 | DSM-5 XC Parent | 25 | Child/adolescent cross-cutting | I | Domain triage thresholds |
 | SNAP-IV-26 | 26 | Child/adolescent ADHD | I | Subscale means |
 | CRAFFT 2.1+N | 10 | Adolescent substance use | I | Part A + CRAFFT + nicotine |

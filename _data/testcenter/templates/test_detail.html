@@ -70,8 +70,8 @@
         <h3>{{ 'Subscales' if lang == 'en' else 'Subskalen' }}</h3>
         <ul>
             {% for sub in (test.scoring.get('subscales') or test.scoring.get('domains', [])) %}
-            <li><strong>{{ t(sub.name, lang) }}</strong>
-                {% if sub.get('items') %} (Items: {{ sub.items|join(', ') }}){% endif %}
+            <li><strong>{{ t(sub.get('name') or sub.get('label'), lang) }}</strong>
+                {% if sub.get('items') %} (Items: {{ sub['items']|join(', ') }}){% endif %}
             </li>
             {% endfor %}
         </ul>
